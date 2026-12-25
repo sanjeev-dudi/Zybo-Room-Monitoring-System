@@ -4,9 +4,7 @@ An embedded room monitoring system built on the Digilent Zybo Z7-10 (Zynq-7000).
 
 ## Project Demonstration
 
-Watch the Zybo Z7-10 room monitoring system in action in this 5-minute hardware demonstration.
-
-**[Watch the video demonstration](https://drive.google.com/file/d/1Js26lDlrhBgXy4dhcRsdaOmqaWEKtcxu/view?usp=drive_link)**
+[Watch the video demonstration](https://drive.google.com/file/d/1Js26lDlrhBgXy4dhcRsdaOmqaWEKtcxu/view?usp=drive_link)
 
 ## Features
 
