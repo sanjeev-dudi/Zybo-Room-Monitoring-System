@@ -2,6 +2,12 @@
 
 An embedded room monitoring system built on the Digilent Zybo Z7-10 (Zynq-7000). The project combines FPGA hardware and embedded C software to monitor temperature and ambient light, display readings in real time, and provide configurable environmental alerts.
 
+## Project Demonstration
+
+Watch the Zybo Z7-10 room monitoring system in action in this 5-minute hardware demonstration.
+
+**[Watch the video demonstration](https://drive.google.com/file/d/1Js26lDlrhBgXy4dhcRsdaOmqaWEKtcxu/view?usp=drive_link)**
+
 ## Features
 
 - Real-time temperature and ambient light monitoring
